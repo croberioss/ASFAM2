@@ -1,0 +1,68 @@
+:root{
+  --asfam-primary: #063970;
+  --asfam-secondary: #93c4f9;
+  --asfam-bg: #e6edff;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+.logo-asfam{
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.navbar {
+  background-color: var(--asfam-secondary);
+}
+
+#cabecalho .nav .nav-link,
+.navbar-brand, .navbar-brand:hover{
+  color: #fff;
+}
+
+#cabecalho .nav .nav-link.active{
+  background-color: #fff;
+  color: var(--asfam-primary);
+  border-radius: 10px;
+}
+
+.section-title span,
+.text-colored{
+  color: var(--asfam-primary);
+}
+
+.hero{
+  background: linear-gradient(135deg, var(--asfam-primary), #0b4ea2);
+  color: #fff;
+}
+
+.hero-card{
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 18px;
+  backdrop-filter: blur(6px);
+}
+
+.btn-primary{
+  background-color: var(--asfam-primary);
+  border-color: var(--asfam-primary);
+}
+
+.btn-primary:hover{
+  filter: brightness(1.05);
+}
+
+.card-img-top{
+  max-height: 230px;
+  object-fit: cover;
+}
+
+@media (max-width: 767px) {
+  .logo-asfam{
+    width: 38px;
+    height: 38px;
+  }
+}
